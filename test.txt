@@ -1,2 +1,6 @@
 I am master
+<<<<<<< HEAD
 login
+=======
+uat
+>>>>>>> uat
